@@ -1,0 +1,21 @@
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Maven (all modules)
+**/target/
+**/ target/
+
+# Test reports
+**/test-output/
+**/cucumber-reports/
+**/*.log
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+*.iml
+
