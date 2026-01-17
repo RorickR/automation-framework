@@ -4,7 +4,7 @@ import io.cucumber.testng.AbstractTestNGCucumberTests;
 import io.cucumber.testng.CucumberOptions;
 
 @CucumberOptions(
-		features = "src/test/resources/featureFiles",
+		features = "src/test/resources/features",
 		glue = {"com.rorick.api.stepdefinitions"},
 		plugin = {
 				"pretty",
