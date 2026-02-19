@@ -4,8 +4,12 @@ import io.cucumber.testng.AbstractTestNGCucumberTests;
 import io.cucumber.testng.CucumberOptions;
 
 @CucumberOptions(
-		features = "src/test/resources/features",
-		glue = {"src/test/java/com.rorick.ui.stepdefinitions"},
+		features = "src/test/resources/features/navigation_browser.feature",
+		glue = {
+				"com.rorick.ui.stepdefinitions",
+				"com.rorick.ui.hooks"
+				
+		},
 		plugin = {"pretty",
 				"html: target/cucumber-reports/cucumber.html",
 				"json: target/cucumber-reports/cucumber.json",

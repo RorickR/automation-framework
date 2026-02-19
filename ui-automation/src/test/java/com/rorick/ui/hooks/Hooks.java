@@ -23,7 +23,7 @@ public class Hooks {
 	public void setUp() {
 		DriverFactory.InitiateBrowser();
 		WebDriver driver = DriverFactory.getDriver();
-		driver.get(ConfigReader.getProperties("baser.url"));
+		driver.get(ConfigReader.getProperties("base.url"));
 	}
 	@After
 	public void tearDown(Scenario scenario){

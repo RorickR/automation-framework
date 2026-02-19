@@ -15,7 +15,7 @@ public final class DriverFactory {
 	}
 	
 	public static void InitiateBrowser() {
-		String browser = ConfigReader.getProperties("Browser");
+		String browser = ConfigReader.getProperties("browser");
 		WebDriver driver;
 		
 		switch(browser) {
