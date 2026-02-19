@@ -13,19 +13,6 @@ public class GetEmployeeById {
 	
 	private Response response;
 	
-	@Given("the base API URI is {string}")
-	public void the_base_api_uri_is(String string) {
-	    // Write code here that turns the phrase above into concrete actions
-		RestAssured.baseURI = string;
-	}
-
-	@When("I send a GET request to {string}")
-	public void i_send_a_get_request_to(String string) {
-		response = given()
-				.log().all()
-				.when()
-				.get(string);
-	}
 	
 	@Then("the response ID should be {string}")
 	public void the_response_id_should_be(String string) {

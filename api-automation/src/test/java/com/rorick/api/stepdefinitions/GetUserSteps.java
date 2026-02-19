@@ -15,19 +15,8 @@ public class GetUserSteps {
 
 	private Response response;
 
-		@Given("the API base URI is {string}")
-		public void the_api_base_uri_is(String string) {
-		    // Write code here that turns the phrase above into concrete actions
-		    RestAssured.baseURI = string;
-			
-		}
-		@When("I send a GET request to {string}")
-		public void i_send_a_get_request_to(String string) {
-		    // Write code here that turns the phrase above into concrete actions
-			
-		    response = given()
-		    		.when()
-		    		.get(string);
+
+		
 		    
 //			int maxRetries=3;
 //			int attempt=0;
@@ -59,7 +48,6 @@ public class GetUserSteps {
 //	
 //			}
 //			    
-		}
 		@Then("the response status code should be {int}")
 		public void the_response_status_code_should_be(Integer int1) {
 		    // Write code here that turns the phrase above into concrete actions
